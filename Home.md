@@ -17,3 +17,5 @@ Here is my text.
 
 
 Welcome to the EXERCISE1 wiki!
+
+[ooluyede@gmail.com] (mailto: ooluyede@gmail.com)
